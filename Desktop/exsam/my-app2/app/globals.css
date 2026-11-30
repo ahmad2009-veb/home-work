@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #5b47e0;
+  --radius-ui: 8px;
+}
+
+@layer components {
+  .input { @apply w-full rounded-ui border border-gray-300 px-3 py-2 text-sm outline-none focus:border-brand; }
+  .btn { @apply rounded-ui bg-brand px-4 py-2 text-sm font-medium text-white hover:opacity-90 disabled:opacity-50; }
+  .btn-ghost { @apply rounded-ui border border-gray-300 px-4 py-2 text-sm; }
+  .error { @apply text-xs text-red-600; }
+}
